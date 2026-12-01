@@ -1,0 +1,49 @@
+/* Appearance is scoped to this tool; the supplied shell and analytics are unchanged. */
+.theme-toggle{margin-left:auto;flex:none;background:transparent;color:#fff;border:1px solid #a9bdca;padding:8px 14px;font-size:16px;font-weight:650;min-height:48px;white-space:nowrap}
+.theme-toggle:hover{background:#ffffff18}
+.theme-toggle[hidden]{display:none!important}
+@media(max-width:620px){.theme-toggle{font-size:16px;padding:8px 12px}}
+:root[data-theme="dark"]{color-scheme:dark;background:#101a24;color:#edf4f8;--surface:#1b2a38;--control:#233647;--line:#536c80;--muted:#bbccda;--accent:#a7d9f2;--accent-text:#102635;--green:#85d9c1;--red:#ffb49f;--focus:#f9cf69}
+[data-theme="dark"] .header{background:#142331}
+[data-theme="dark"] .footer{background:#142331;border-color:#3e5365;color:#d2e1eb}
+[data-theme="dark"] .footer-links span,[data-theme="dark"] .hint{color:var(--muted)}
+[data-theme="dark"] button{background:var(--accent);color:var(--accent-text);border-color:var(--accent)}
+[data-theme="dark"] .theme-toggle{background:transparent;color:#edf4f8;border-color:#9bb3c5}
+[data-theme="dark"] .theme-toggle:hover{background:#ffffff18}
+[data-theme="dark"] .skip-link{background:var(--surface);color:#edf4f8}
+[data-theme="dark"] .mode-nav{background:#172632}
+[data-theme="dark"] .mode-nav button{background:transparent;color:#d2e1eb;border-color:transparent}
+[data-theme="dark"] .mode-nav button[aria-current]{background:var(--control);border-color:#7994a9;color:#fff;box-shadow:none}
+[data-theme="dark"] .panel,[data-theme="dark"] .lesson-card,[data-theme="dark"] .study-card{background:var(--surface);border-color:var(--line);box-shadow:none;color:#edf4f8}
+[data-theme="dark"] .lesson-card:hover,[data-theme="dark"] .study-card:hover{border-color:var(--green)}
+[data-theme="dark"] .sub,[data-theme="dark"] .progress-line,[data-theme="dark"] .lesson-card small,[data-theme="dark"] .chev,[data-theme="dark"] .study-card .dot-label,[data-theme="dark"] .editor-caption,[data-theme="dark"] .ref-links{color:var(--muted)}
+[data-theme="dark"] .progress-line progress{accent-color:var(--green)}
+[data-theme="dark"] .progress-line progress::-webkit-progress-bar{background:#3a5062}
+[data-theme="dark"] .progress-line progress::-webkit-progress-value{background:var(--green)}
+[data-theme="dark"] .progress-line progress::-moz-progress-bar{background:var(--green)}
+[data-theme="dark"] .lesson-index{background:#284e48;color:#b3f0dd}
+[data-theme="dark"] .lesson-card.done .lesson-index{background:var(--green);color:#14352e}
+[data-theme="dark"] .secondary,[data-theme="dark"] .option,[data-theme="dark"] .cell-select button{background:var(--control);color:#edf4f8;border-color:#7994a9}
+[data-theme="dark"] .primary{background:var(--accent);color:var(--accent-text);border-color:var(--accent)}
+[data-theme="dark"] .quiet{background:transparent;color:var(--accent);border:0}
+[data-theme="dark"] .cell{background:#142331;border-color:#536c80}
+[data-theme="dark"] .dot{background:#293e50;border-color:#698095}
+[data-theme="dark"] .dot.raised{background:#e4f3ff;border-color:#e4f3ff}
+[data-theme="dark"] .option:hover:not(:disabled){background:#30495d}
+[data-theme="dark"] .option.correct{background:#20463d;color:#b3f0dd;border-color:var(--green)}
+[data-theme="dark"] .option.wrong{background:#542e2b;color:#ffd1c4;border-color:var(--red)}
+[data-theme="dark"] .feedback.good,[data-theme="dark"] .result-score{color:var(--green)}
+[data-theme="dark"] .feedback.bad,[data-theme="dark"] .storage-note{color:var(--red)}
+[data-theme="dark"] .cell-select button[aria-pressed=true]{background:#20463d;border-color:var(--green);outline-color:var(--green)}
+[data-theme="dark"] .dot-button{background:#293e50;color:#e5eff7;border-color:#7994a9}
+[data-theme="dark"] .dot-button[aria-pressed=true]{background:#e4f3ff;color:#102635;border-color:#e4f3ff}
+[data-theme="dark"] .dot-button:disabled,[data-theme="dark"] .option:disabled{opacity:1}
+[data-theme="dark"] select{background:var(--control);color:#edf4f8;border:1px solid #7994a9;border-radius:8px;padding:8px}
+[data-theme="dark"] button:focus-visible,[data-theme="dark"] a:focus-visible,[data-theme="dark"] input:focus-visible,[data-theme="dark"] select:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+/* Match the injected consent UI without modifying the analytics module. */
+[data-theme="dark"] .bf-consent-backdrop{background:#080f18b3}
+[data-theme="dark"] .bf-consent{background:var(--surface);color:#edf4f8}
+[data-theme="dark"] .bf-consent a{color:var(--accent)}
+[data-theme="dark"] .bf-consent-actions .bf-primary{background:var(--accent);color:var(--accent-text);border-color:var(--accent)}
+[data-theme="dark"] .bf-consent-actions .bf-secondary{background:var(--control);color:#edf4f8;border-color:#7994a9}
+[data-theme="dark"] .bf-consent-actions button:focus-visible,[data-theme="dark"] .bf-consent a:focus-visible{outline-color:var(--focus)}
